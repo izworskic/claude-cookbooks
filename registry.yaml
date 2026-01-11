@@ -594,3 +594,13 @@
   categories:
   - Multimodal
   - Tools
+- title: Web scraper PDF agent
+  description: Build an agent that scrapes websites, searches for information, and
+    compiles results into a PDF document.
+  path: tool_use/web_scraper_pdf_agent.ipynb
+  authors:
+  - Anthropic
+  date: '2026-01-11'
+  categories:
+  - Tools
+  - Agent Patterns
