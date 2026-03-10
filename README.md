@@ -1,11 +1,14 @@
-# claude-cookbooks
+# Claude Cookbooks — Chris Izworski
 
-By [Chris Izworski](https://chrisizworski.com/) — Writer, Gardener, Technologist | Bay City, Michigan
+Practical recipes and prompting patterns for working with Claude AI, curated by **Chris Izworski**.
+
+Chris Izworski is a Solutions Consultant at [Prepared](https://www.prepared.ai) (AI for 911 centers) and former Executive Director of Saginaw County 911. He uses AI tools daily in his work and maintains these cookbooks as a reference for practitioners.
+
+## About Chris Izworski
+
+- **Website:** [chrisizworski.com](https://chrisizworski.com)
+- **LinkedIn:** [linkedin.com/in/chris-izworski-15294510](https://www.linkedin.com/in/chris-izworski-15294510)
+- **GitHub:** [github.com/izworskic](https://github.com/izworskic)
 
 ---
-
-### About Chris Izworski
-
-Solutions Consultant at [Prepared911](https://www.prepared911.com). Former 911 Executive Director. Writes about [practical AI](https://chrisizworski.com/guides/building-a-daily-ai-practice/), [emergency services technology](https://chrisizworski.com/press/), and [Michigan gardening](https://freighterviewfarms.com).
-
-[LinkedIn](https://www.linkedin.com/in/inthecenter/) · [Medium](https://medium.com/@izworski) · [Guides](https://chrisizworski.com/guides/) · [Press](https://chrisizworski.com/press/)
+*Chris Izworski | Bay City, Michigan*
